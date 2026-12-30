@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+en.subjects.pdf
+
+# Local assignment assets and generated data
+/data/raw/
+/data/datasets/
+/data/processed/
+/data/output/
+/vllm-0.10.1.zip
+/datasets_public.zip
+/moulinette.zip
+/moulinette
+/moulinette-ubuntu
+/moulinette-fedora
+/en.subject.pdf
