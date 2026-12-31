@@ -6,4 +6,5 @@ readme = "README.md"
 requires-python = ">=3.13.1"
 dependencies = [
     "langchain-text-splitters>=1.2.0",
+    "pydantic>=2.9.0",
 ]
