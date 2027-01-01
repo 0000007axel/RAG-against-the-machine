@@ -5,6 +5,7 @@ from __future__ import annotations
 import ast
 import re
 from pathlib import Path
+from typing import Annotated
 
 from pydantic import BaseModel, Field, model_validator
 
@@ -17,8 +18,8 @@ class Chunk(BaseModel):
     """
 
     file_path: str
-    first_character_index: int = Field(ge=0)
-    last_character_index: int = Field(ge=0)
+    first_character_index: Annotated[int, Field(ge=0)]
+    last_character_index: Annotated[int, Field(ge=0)]
     text: str
 
     @model_validator(mode="after")
